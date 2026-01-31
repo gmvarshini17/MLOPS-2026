@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/VRUSHABA/Desktop/DSC-MLOPS-2026/mlruns/1/models/m-64da441d80fe4363b7f073f626c9e559/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-64da441d80fe4363b7f073f626c9e559
+model_size_bytes: 557552
+model_uuid: m-64da441d80fe4363b7f073f626c9e559
+prompts: null
+run_id: f22489c7f42d4888ab3e888020cbea2b
+utc_time_created: '2026-01-24 07:33:35.516916'

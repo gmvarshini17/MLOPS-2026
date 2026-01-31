@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+   High Risk       1.00      1.00      1.00        14
+    Low Risk       1.00      0.08      0.15        12
+ Medium Risk       0.87      1.00      0.93        74
+
+    accuracy                           0.89       100
+   macro avg       0.96      0.69      0.69       100
+weighted avg       0.90      0.89      0.85       100
